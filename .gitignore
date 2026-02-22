@@ -1,0 +1,7 @@
+.ruby-lsp
+.claude/tmp/*
+*.gem
+pkg/
+coverage/
+.bundle/
+tmp/
